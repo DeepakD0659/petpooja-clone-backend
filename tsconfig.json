@@ -20,6 +20,56 @@
     "forceConsistentCasingInFileNames": true,
     "noImplicitAny": false,
     "strictBindCallApply": false,
-    "noFallthroughCasesInSwitch": false
+    "noFallthroughCasesInSwitch": false,
+    "paths": {
+      "@app/auth": [
+        "libs/auth/src"
+      ],
+      "@app/auth/*": [
+        "libs/auth/src/*"
+      ],
+      "@app/crm": [
+        "libs/crm/src"
+      ],
+      "@app/crm/*": [
+        "libs/crm/src/*"
+      ],
+      "@app/database": [
+        "libs/database/src"
+      ],
+      "@app/database/*": [
+        "libs/database/src/*"
+      ],
+      "@app/hr": [
+        "libs/hr/src"
+      ],
+      "@app/hr/*": [
+        "libs/hr/src/*"
+      ],
+      "@app/inventory": [
+        "libs/inventory/src"
+      ],
+      "@app/inventory/*": [
+        "libs/inventory/src/*"
+      ],
+      "@app/kitchen": [
+        "libs/kitchen/src"
+      ],
+      "@app/kitchen/*": [
+        "libs/kitchen/src/*"
+      ],
+      "@app/orders": [
+        "libs/orders/src"
+      ],
+      "@app/orders/*": [
+        "libs/orders/src/*"
+      ],
+      "@app/pos": [
+        "libs/pos/src"
+      ],
+      "@app/pos/*": [
+        "libs/pos/src/*"
+      ]
+    }
   }
 }

@@ -1,5 +1,5 @@
 {
-  "name": "petpooja-clone-backend",
+  "name": "mj-cognition-backend",
   "version": "0.0.1",
   "description": "",
   "author": "",
@@ -7,11 +7,11 @@
   "license": "UNLICENSED",
   "scripts": {
     "build": "nest build",
-    "format": "prettier --write \"src/**/*.ts\" \"test/**/*.ts\"",
+    "format": "prettier --write \"src/**/*.ts\" \"test/**/*.ts\" \"libs/**/*.ts\"",
     "start": "nest start",
     "start:dev": "nest start --watch",
     "start:debug": "nest start --debug --watch",
-    "start:prod": "node dist/main",
+    "start:prod": "node dist/apps/api-gateway/main",
     "lint": "eslint \"{src,apps,libs,test}/**/*.ts\" --fix",
     "test": "jest",
     "test:watch": "jest --watch",
@@ -59,7 +59,7 @@
       "json",
       "ts"
     ],
-    "rootDir": "src",
+    "rootDir": ".",
     "testRegex": ".*\\.spec\\.ts$",
     "transform": {
       "^.+\\.(t|j)s$": "ts-jest"
@@ -67,7 +67,21 @@
     "collectCoverageFrom": [
       "**/*.(t|j)s"
     ],
-    "coverageDirectory": "../coverage",
-    "testEnvironment": "node"
+    "coverageDirectory": "./coverage",
+    "testEnvironment": "node",
+    "roots": [
+      "<rootDir>/src/",
+      "<rootDir>/libs/"
+    ],
+    "moduleNameMapper": {
+      "^@app/auth(|/.*)$": "<rootDir>/libs/auth/src/$1",
+      "^@app/crm(|/.*)$": "<rootDir>/libs/crm/src/$1",
+      "^@app/database(|/.*)$": "<rootDir>/libs/database/src/$1",
+      "^@app/hr(|/.*)$": "<rootDir>/libs/hr/src/$1",
+      "^@app/inventory(|/.*)$": "<rootDir>/libs/inventory/src/$1",
+      "^@app/kitchen(|/.*)$": "<rootDir>/libs/kitchen/src/$1",
+      "^@app/orders(|/.*)$": "<rootDir>/libs/orders/src/$1",
+      "^@app/pos(|/.*)$": "<rootDir>/libs/pos/src/$1"
+    }
   }
 }
